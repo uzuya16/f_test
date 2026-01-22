@@ -29,8 +29,8 @@
             <form class="form-container" id="applicationForm">
 
                 <!-- 통신망 및 결제방식 -->
-                <section class="form-section section-no-padding-top">
-                    <div class="section-row section-no-padding-top">
+                <section class="form-section" style="padding-top: 0 !important;">
+                    <div class="section-row" style="padding-top: 0 !important;">
                         <div class="section-label">
                             <span class="label-text">통신망 및 결제방식</span>
                             <span class="required">(필수)</span>
@@ -140,7 +140,7 @@
                             </div>
 
                             <!-- 국적 (외국인용) -->
-                            <div class="field-group foreigner-only">
+                            <div class="field-group foreigner-only" style="display: none;">
                                 <label class="field-label">국적(Nationality) <span class="required_s">(필수)</span></label>
                                 <div class="input-wrap">
                                     <input type="text" id="nationality" name="nationality" class="input-type2" placeholder="국적(Nationality)">
@@ -148,7 +148,7 @@
                             </div>
 
                             <!-- 외국인 등록(여권)번호 (외국인용) -->
-                            <div class="field-group foreigner-only">
+                            <div class="field-group foreigner-only" style="display: none;">
                                 <label class="field-label">
                                     외국인 등록(여권)번호
                                     <span class="passport_en">(Alien Registration(Passport) Number) </span>
@@ -193,7 +193,7 @@
                             </div>
 
                             <!-- 이메일 (선불용) -->
-                            <div class="field-group prepaid-only">
+                            <div class="field-group prepaid-only" style="display: none;">
                                 <label class="field-label">이메일 <span class="optional">(선택)</span></label>
                                 <div class="input-row two-col">
                                     <div class="form-field email-input-field">
@@ -248,7 +248,7 @@
                         <div class="section-content">
 
                             <!-- 자동 충전 방법 (선불용) -->
-                            <div class="field-group prepaid-only">
+                            <div class="field-group prepaid-only" style="display: none;">
                                 <label class="field-label">자동 충전 방법 <span class="required_s">(필수)</span></label>
                                 <div class="select-wrap">
                                     <select id="autoRechargeMethod" name="autoRechargeMethod" class="select-type2">
@@ -260,7 +260,7 @@
                             </div>
 
                             <!-- 자동 충전 금액 (선불 - 은행/신용카드 선택 시) -->
-                            <div class="field-group prepaid-only" id="autoRechargeAmountGroup">
+                            <div class="field-group prepaid-only" id="autoRechargeAmountGroup" style="display: none;">
                                 <label class="field-label">자동 충전 금액(원) <span class="required_s">(필수)</span></label>
                                 <div class="input-wrap">
                                     <input type="text" id="autoRechargeAmount" name="autoRechargeAmount" class="input-type2" placeholder="자동 충전 금액">
@@ -373,7 +373,7 @@
                             </div>
 
                             <!-- 계좌번호 (선불 자동충전 은행 선택 시) -->
-                            <div class="field-group toggle-field" id="accountNumberGroup">
+                            <div class="field-group" id="accountNumberGroup" style="display: none;">
                                 <label class="field-label">계좌번호 <span class="required_s">(필수)</span></label>
                                 <div class="input-wrap">
                                     <input type="text" id="autoRechargeAccountNumber" name="autoRechargeAccountNumber" class="input-type2" placeholder="계좌번호">
@@ -381,12 +381,12 @@
                             </div>
 
                             <!-- 카드 정보 (선불 자동충전 신용카드 선택 시) -->
-                            <div class="field-group toggle-field" id="prepaidCardInfoGroup">
+                            <div class="field-group" id="prepaidCardInfoGroup" style="display: none;">
                                 <label class="field-label">카드 정보 <span class="required_s">(필수)</span></label>
                                 <div class="input-wrap">
                                     <input type="text" id="prepaidCardNumber" name="prepaidCardNumber" class="input-type2" placeholder="신용(체크)카드 번호">
                                 </div>
-                                <div class="input-row two-col mt-12">
+                                <div class="input-row two-col" style="margin-top: 12px;">
                                     <div class="form-field">
                                         <div class="select-wrap">
                                             <select id="prepaidCardExpiryMonth" name="prepaidCardExpiryMonth" class="select-type2">
@@ -540,7 +540,7 @@
                             </div>
 
                             <!-- 부가 서비스 (선불용) - 요금제 바로 밑 -->
-                            <div class="field-group prepaid-only" id="prepaidAdditionalServiceGroup">
+                            <div class="field-group prepaid-only" style="display: none;" id="prepaidAdditionalServiceGroup">
                                 <label class="field-label">부가 서비스 <span class="optional">(선택)</span></label>
                                 <div class="input-wrap">
                                     <input type="text" id="prepaidAdditionalService" name="prepaidAdditionalService" class="input-type2" placeholder="부가서비스명">
@@ -622,7 +622,7 @@
                             </div>
 
                             <!-- 번호 이동할 전화번호 (선불 + 번호이동 시) -->
-                            <div class="field-group prepaid-number-transfer">
+                            <div class="field-group prepaid-number-transfer" style="display: none;">
                                 <label class="field-label">번호 이동할 전화번호 <span class="required_s">(필수)</span></label>
                                 <div class="input-row two-col">
                                     <div class="form-field">
@@ -639,7 +639,7 @@
                                         </div>
                                     </div>
                                 </div>
-                                <div class="input-row two-col mt-12">
+                                <div class="input-row two-col" style="margin-top: 12px;">
                                     <div class="form-field">
                                         <div class="select-wrap">
                                             <select id="prepaidPreviousCarrier" name="prepaidPreviousCarrier" class="select-type2">
@@ -654,7 +654,7 @@
                                         </div>
                                     </div>
                                     <!-- 알뜰폰 선택 시 업체명 입력 -->
-                                    <div class="form-field toggle-field" id="prepaidMvnoNameField">
+                                    <div class="form-field toggle-field" id="prepaidMvnoNameField" style="display: none;">
                                         <div class="input-wrap">
                                             <input type="text" id="prepaidMvnoName" name="prepaidMvnoName" class="input-type2" placeholder="알뜰폰 업체명">
                                         </div>
@@ -680,13 +680,13 @@
                             </div>
 
                             <!-- 신청 고객명 (대리인) - 후불에서 대리인 선택 시 표시 -->
-                            <div class="field-group agent-name-group" id="agentNameGroup">
+                            <div class="field-group toggle-field" id="agentNameGroup" style="display: none; padding: 0;">
                                 <label class="field-label">신청 고객명 (대리인) <span class="required_s">(필수)</span></label>
                                 <div class="input-wrap">
                                     <input type="text" id="agentName" name="agentName" class="input-type2" placeholder="신청 고객명 (대리인)">
                                 </div>
                             </div>
-                            
+
                             <!-- 부가 서비스 (후불용) -->
                             <div class="field-group postpaid-only">
                                 <label class="field-label">부가 서비스 <span class="optional">(선택)</span></label>
@@ -710,7 +710,7 @@
                                     </label>
                                     <div class="input-wrap flex-grow">
                                         <!-- 모바일용 select -->
-                                        <select id="otherServiceNameSelect" name="otherServiceNameSelect" class="input-type2 mobile-only" disabled>
+                                        <select id="otherServiceNameSelect" name="otherServiceNameSelect" class="input-type2 mobile-only" disabled style="display: none;">
                                             <option value="">기타 부가서비스 선택</option>
                                             <option value="테스트">테스트</option>
                                         </select>
@@ -725,14 +725,14 @@
                 </section>
 
                 <!-- 접수자 정보 (인쇄 버튼 바로 위) -->
-                <section class="form-section agent-info-section" id="agentInfoSection">
-                    <div class="section-row section-no-padding-top">
+                <section class="form-section" id="agentInfoSection" style="padding-top: 0 !important; padding-bottom: 40px !important;">
+                    <div class="section-row form-group" style="padding-top: 0 !important;">
                         <div class="section-label">
                             <span class="label-text"></span>
                         </div>
                         <div class="section-content">
                             <!-- 신청 고객 (대리인) - 선불 + 본인 외 선택 시 표시 -->
-                            <div class="field-group prepaid-only" id="applicantNameGroup">
+                            <div class="field-group prepaid-only" id="applicantNameGroup" style="display: none;">
                                 <label class="field-label">신청 고객 (대리인) <span class="required_s">(필수)</span></label>
                                 <div class="input-wrap">
                                     <input type="text" id="applicantName" name="applicantName" class="input-type2" placeholder="신청 고객명 (대리인)">

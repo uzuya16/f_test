@@ -268,44 +268,6 @@
   margin-top: 12px;
 }
 
-/* Visibility and Display Utilities */
-.foreigner-only,
-.prepaid-only,
-.postpaid-only,
-.prepaid-number-transfer {
-  display: none;
-}
-
-/* Section Padding Utilities */
-.section-no-padding-top {
-  padding-top: 0 !important;
-}
-
-.agent-info-section {
-  padding-top: 0 !important;
-  padding-bottom: 40px !important;
-}
-
-.agent-name-group {
-  display: none;
-  padding: 0;
-}
-
-/* Mobile Select Toggle */
-.mobile-only {
-  display: none;
-}
-
-@media (max-width: 767px) {
-  .desktop-only {
-    display: none;
-  }
-
-  .mobile-only {
-    display: block;
-  }
-}
-
 /* Input Styles */
 .input-wrap {
   position: relative;
@@ -635,15 +597,21 @@ input[type="tel"]:focus {
   background: #F0543A;
 }
 
-/* Margin Utilities */
+/*     마진용         */
 .mb_12 {
   margin-bottom: 12px;
 }
-
 .mb_16 {
   margin-bottom: 16px;
 }
 
+.form-group {
+  margin-top: 24px;
+}
+/*
+.number_section {
+  padding-top: 40px;
+} */
 
 /* ===== 반응형 ===== */
 
